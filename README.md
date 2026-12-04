@@ -515,6 +515,7 @@ A key finding of this survey is that existing benchmarks systematically overesti
 | Stability AI | SF3D | Open | [stability.ai](https://stability.ai/) |
 | NVIDIA | Edify 3D | Closed | [build.nvidia.com](https://build.nvidia.com/) |
 | SUDO AI | - | Closed | [sudo.ai](https://www.sudo.ai/) |
+| Mint | Mint Modeler | Closed | [mint.gg](https://mint.gg/) |
 
 ---
 
